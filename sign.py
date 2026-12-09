@@ -464,6 +464,7 @@ def fastlane_register_app(
         "aps-environment": tuple(["--push-notification"]),  # iOS
         "com.apple.developer.aps-environment": tuple(["--push-notification"]),  # macOS
         "com.apple.developer.healthkit": tuple(["--health-kit"]),
+        "com.apple.developer.healthkit.background-delivery": tuple(["--health-kit"]),
         "com.apple.developer.homekit": tuple(["--home-kit"]),
         "com.apple.external-accessory.wireless-configuration": tuple(["--wireless-accessory"]),
         "inter-app-audio": tuple(["--inter-app-audio"]),
@@ -1006,6 +1007,7 @@ class Signer:
                 "com.apple.developer.team-identifier",
                 "com.apple.developer.healthkit",
                 "com.apple.developer.healthkit.access",
+                "com.apple.developer.healthkit.background-delivery",
                 "com.apple.developer.homekit",
                 "com.apple.external-accessory.wireless-configuration",
                 "com.apple.security.application-groups",
